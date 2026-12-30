@@ -1,0 +1,17 @@
+{
+ "name": "rob4_ctrl_world",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the present frame repeated",
+ "metric": "val PSNR of 8 future frames (dB)",
+ "value": 30.9773,
+ "chance": 22.6854,
+ "first10_loss": 0.39671,
+ "last10_loss": 0.07067,
+ "gpu_h": 0.654,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-30 10:55",
+ "notes": "Ctrl-World (Guo et al. 2025): joint prediction of both cameras, sparse memory frames from the past and frame-level action conditioning; present frame repeated 22.69 dB, tokenizer alone 40.05 dB; 14.5 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 10.0 GiB; seed 777"
+}
